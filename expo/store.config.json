@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Haitian Bonnyandclyde",
+        "subtitle": "Boutique et commande WhatsApp",
+        "description": "Choisissez vos produits et envoyez votre commande en quelques secondes.\n\nParcourez la boutique, touchez un produit ou glissez-le dans votre panier. Le total estimé se met à jour au fur et à mesure, pour savoir exactement où vous en êtes avant de commander.\n\nUne fois votre sélection prête, un seul geste suffit: envoyez votre commande directement sur WhatsApp et poursuivez la conversation avec la boutique.\n\nSimple, rapide et pensé pour acheter sans détour.\n\nPoints forts:\n\nUne boutique facile à parcourir\nAjout d'un produit d'un toucher ou d'un glissement\nTotal estimé visible en continu\nCommande envoyée sur WhatsApp en un geste",
+        "keywords": [
+          "panier",
+          "achat",
+          "produits",
+          "shopping",
+          "mode",
+          "livraison",
+          "magasin",
+          "haiti",
+          "acheter"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Haitian Bonnyandclyde",
+        "shortDescription": "Choisissez vos produits et envoyez votre commande sur WhatsApp.",
+        "fullDescription": "Haitian Bonnyandclyde est une boutique mobile qui simplifie les achats. Le principe: choisir des produits, consulter le total, puis envoyer la commande en quelques secondes.\n\nLa boutique se parcourt facilement, et un article s'ajoute d'un simple toucher. Il est aussi possible de glisser un produit vers la sélection. Le geste est rapide, naturel et agréable.\n\nGardez le contrôle de votre budget. Le total estimé s'affiche pendant la composition du panier, ce qui permet de savoir où en est la sélection avant de valider.\n\nQuand tout est prêt, place à l'étape finale. Un bouton permet d'envoyer la commande sur WhatsApp. L'échange se poursuit ensuite directement avec le vendeur, comme dans une conversation habituelle.\n\nFonctionnalités:\n\n- Parcourir les produits de la boutique\n- Ajouter un article en le touchant ou en le glissant\n- Suivre le total estimé du panier\n- Envoyer la commande sur WhatsApp en un geste\n\nPour acheter sans compliquer les choses, l'application garde un parcours court: choisir, vérifier, envoyer."
+      }
+    }
+  }
+}
