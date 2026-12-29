@@ -1,7 +1,11 @@
 // Gesture handler must load before navigation modules (Expo Router requirement).
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import "../global.css";
+import { Poppins_500Medium } from "@expo-google-fonts/poppins/500Medium";
+import { Poppins_600SemiBold } from "@expo-google-fonts/poppins/600SemiBold";
+import { Poppins_700Bold } from "@expo-google-fonts/poppins/700Bold";
 import Constants from "expo-constants";
+import { useFonts } from "expo-font";
 import { Stack, ThemeProvider } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { colorScheme } from "nativewind";
@@ -57,6 +61,7 @@ export const unstable_settings = {
 export default function RootLayout() {
   const scheme = useAppColorScheme();
   const entranceReady = useEntranceReady();
+  const [fontsLoaded, fontsError] = useFonts({ Poppins_500Medium, Poppins_600SemiBold, Poppins_700Bold });
 
   useLayoutEffect(() => {
     // Native applies app.json's userInterfaceStyle itself; on web nothing reads it, so seed NativeWind's store.
@@ -71,7 +76,7 @@ export default function RootLayout() {
   }, [scheme]);
 
   // A few milliseconds on Android and web, while storage answers which screens have had their entrance.
-  if (!entranceReady) return null;
+  if (!entranceReady || (!fontsLoaded && !fontsError)) return null;
 
   return (
     // Native gesture components need this root, and Expo Router does not provide it.

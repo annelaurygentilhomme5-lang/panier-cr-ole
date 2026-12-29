@@ -10,41 +10,51 @@ export const space = { inline: 4, stack: 8, item: 12, inset: 16, margin: 20, gro
 // One device pixel: the width of every separator line (`border-hairline`, `h-hairline` in classes).
 export const hairline = StyleSheet.hairlineWidth;
 
+// Idea: one shelf, one basket, and everything you touch drops into it.
 // Hex mirror of the RGB channels in global.css — change a token in both places.
 export const palette = {
   light: {
-    background: "#f2f2f7",
-    foreground: "#000000",
+    background: "#f8f0e4",
+    foreground: "#4a231f",
     card: "#ffffff",
-    cardForeground: "#000000",
-    primary: "#0040dd",
-    primaryForeground: "#ffffff",
-    secondary: "#e5e5ea",
-    secondaryForeground: "#000000",
-    muted: "#e5e5ea",
-    mutedForeground: "#5c5c61",
-    destructive: "#d70015",
+    cardForeground: "#4a231f",
+    primary: "#4a231f",
+    primaryForeground: "#f8f0e4",
+    secondary: "#ecdfd0",
+    secondaryForeground: "#4a231f",
+    muted: "#ecdfd0",
+    mutedForeground: "#7a5650",
+    destructive: "#b3261e",
     destructiveForeground: "#ffffff",
-    border: "#e7e7e8",
-    input: "#e5e5ea",
+    border: "#e6d7c7",
+    input: "#ecdfd0",
+    accent: "#a4502f",
+    accentForeground: "#ffffff",
+    rail: "#d8a582",
   },
   dark: {
-    background: "#000000",
-    foreground: "#ffffff",
-    card: "#1c1c1e",
-    cardForeground: "#ffffff",
-    primary: "#409cff",
-    primaryForeground: "#000000",
-    secondary: "#2c2c2e",
-    secondaryForeground: "#ffffff",
-    muted: "#2c2c2e",
-    mutedForeground: "#98989d",
-    destructive: "#ff453a",
-    destructiveForeground: "#000000",
-    border: "#38383a",
-    input: "#2c2c2e",
+    background: "#241412",
+    foreground: "#f8f0e4",
+    card: "#3a2522",
+    cardForeground: "#f8f0e4",
+    primary: "#e2a981",
+    primaryForeground: "#2a1512",
+    secondary: "#46302b",
+    secondaryForeground: "#f8f0e4",
+    muted: "#46302b",
+    mutedForeground: "#cdb5a4",
+    destructive: "#ff8a7a",
+    destructiveForeground: "#2a1512",
+    border: "#4f3832",
+    input: "#46302b",
+    accent: "#ee9d78",
+    accentForeground: "#2a1512",
+    rail: "#6a4334",
   },
 } as const;
+
+// Ground of the brand illustrations: their screens keep it in both appearances, so the drawings have no visible edge.
+export const paper = palette.light;
 
 export type ColorScheme = keyof typeof palette;
 export type ThemeColors = (typeof palette)[ColorScheme];

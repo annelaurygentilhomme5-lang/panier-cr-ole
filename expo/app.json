@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "Haitian Bonnyandclyde",
     "slug": "p734702b7156840bda74a4d60e6f0cfd7",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "p734702b7156840bda74a4d60e6f0cfd7",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -27,7 +31,11 @@
       "expo-font"
     ],
     "android": {
-      "package": "app.p734702b7156840bda74a4d60e6f0cfd7"
+      "package": "app.p734702b7156840bda74a4d60e6f0cfd7",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-android.png",
+        "backgroundColor": "#F8F0E4"
+      }
     }
   }
 }
