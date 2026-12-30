@@ -33,9 +33,9 @@ The published site serves only that prefix without a Lovable login, which the
 phone never has; the helper verifies the caller's Supabase session token on
 every operation that is not marked public, and a free public read such as the
 version route needs none. The skill has the helper, the generator and the
-rules for changing an operation while builds are installed. `index.tsx` is a
-status page and renders no app data; build web pages here only when the user
-asks for a website.
+rules for changing an operation while builds are installed. The user asked for a website: `index.tsx`, `boutique.tsx` and `merci.tsx` are the
+browser version of the boutique. It stores nothing on the server; the catalogue
+and the order message come from `expo/lib/commande.ts`.
 
 | File | URL |
 | --- | --- |

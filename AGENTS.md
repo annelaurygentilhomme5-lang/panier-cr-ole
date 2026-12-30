@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- The web boutique (`src/routes`) and the phone app (`expo/`) are two front ends of one shop: catalogue, prices and the WhatsApp message live only in `expo/lib/commande.ts`, which `src` imports by relative path. Why: one place to change a price.
+- The web boutique has no server writes: no table, server function or `/api` route that changes shop content, and the basket stays in the visitor's browser. Why: the owner wants the public page read-only.
+- `src/assets/boutique/*.webp` are lighter copies of `expo/assets/boutique/*.png`; regenerate them when the artwork changes. Why: customers open the site on mobile data.
