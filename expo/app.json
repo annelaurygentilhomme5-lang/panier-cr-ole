@@ -35,7 +35,8 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon-android.png",
         "backgroundColor": "#F8F0E4"
-      }
+      },
+      "versionCode": 2
     }
   }
 }
