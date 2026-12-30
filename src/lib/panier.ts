@@ -54,7 +54,7 @@ export function removeFromBasket(id: ProductId, key?: number) {
   load();
   const index =
     key === undefined
-      ? basket.items.findLastIndex((item) => item.id === id)
+      ? basket.items.map((item) => item.id).lastIndexOf(id)
       : basket.items.findIndex((item) => item.key === key);
   if (index < 0) return;
   commit(
